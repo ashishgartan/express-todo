@@ -1,0 +1,8 @@
+{
+  "todos": [
+    { "id": 1, "title": "Buy groceries", "completed": false },
+    { "id": 2, "title": "Finish homework", "completed": true },
+    { "id": 3, "title": "Clean the room", "completed": false },
+    { "id": 4, "title": "Call a friend", "completed": false }
+  ]
+}

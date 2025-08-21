@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f5f7fa;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .login-container {
+        background: #fff;
+        padding: 2rem;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        width: 350px;
+        text-align: center;
+      }
+
+      h1 {
+        margin-bottom: 1.5rem;
+        color: #333;
+      }
+
+      .success {
+        color: green;
+        margin-top: 1rem;
+      }
+      label {
+        display: block;
+        text-align: left;
+        margin-bottom: 0.5rem;
+        font-weight: bold;
+        color: #555;
+      }
+
+      input {
+        width: 100%;
+        padding: 0.7rem;
+        margin-bottom: 1.2rem;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 1rem;
+      }
+
+      button {
+        background: #ff6b6b;
+        color: #fff;
+        border: none;
+        padding: 0.8rem 1.2rem;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 1rem;
+        transition: background 0.3s ease;
+        width: 100%;
+      }
+
+      button:hover {
+        background: #e55353;
+      }
+
+      .error {
+        color: red;
+        margin-top: 1rem;
+      }
+
+      .signup-link {
+        margin-top: 1rem;
+        color: #555;
+      }
+
+      .signup-link a {
+        color: #ff6b6b;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      .signup-link a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="login-container">
+      <h1>Login</h1>
+
+      <form action="/auth/login" method="POST">
+        <div>
+          <label for="username">Username</label>
+          <input type="text" name="username" id="username" required />
+        </div>
+
+        <div>
+          <label for="password">Password</label>
+          <input type="password" name="password" id="password" required />
+        </div>
+
+        <button type="submit">Login</button>
+      </form>
+      <% if (error && error !== "") { %>
+      <p class="error"><%= error %></p>
+      <% } %> <% if (success && success !== "") { %>
+      <p class="success"><%= success %></p>
+      <script>
+        // Redirect to home after 1 second
+        setTimeout(() => {
+          window.location.href = "/todo";
+        }, 1000);
+      </script>
+      <% } %>
+
+      <!-- 👇 No account? Signup -->
+      <p class="signup-link">
+        Don’t have an account? <a href="/auth/signup">Sign up</a>
+      </p>
+    </div>
+  </body>
+</html>

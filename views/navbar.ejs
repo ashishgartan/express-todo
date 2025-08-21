@@ -1,0 +1,64 @@
+<header
+  style="
+    background: #1a1a1a;
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  "
+>
+  <!-- 🌟 Logo -->
+  <div style="font-size: 1.5rem; font-weight: bold">🌟 MyWebsite</div>
+  <h1><%= user.username%></h1>
+  <!-- 🔗 Navigation Links -->
+  <nav>
+    <a href="/" style="color: #fff; margin: 0 1rem; text-decoration: none"
+      >Home</a
+    >
+    <a href="/about" style="color: #fff; margin: 0 1rem; text-decoration: none"
+      >About</a
+    >
+    <a
+      href="/services"
+      style="color: #fff; margin: 0 1rem; text-decoration: none"
+      >Services</a
+    >
+    <a
+      href="/contact"
+      style="color: #fff; margin: 0 1rem; text-decoration: none"
+      >Contact</a
+    >
+  </nav>
+
+  <!-- 🔘 Call-to-Action -->
+  <div>
+    <a
+      href="/auth/login"
+      style="
+        background: #ff6b6b;
+        padding: 0.5rem 1rem;
+        border-radius: 5px;
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+        margin-right: 5px;
+      "
+    >
+      Login
+    </a>
+    <a
+      href="/auth/signup"
+      style="
+        background: #ff6b6b;
+        padding: 0.5rem 1rem;
+        border-radius: 5px;
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+      "
+    >
+      Signup
+    </a>
+  </div>
+</header>
